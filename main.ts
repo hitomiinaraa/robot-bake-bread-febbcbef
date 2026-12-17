@@ -1,3 +1,4 @@
+// Morning kitchens reward patience, curiosity, and a brave first tray.
 // A tiny flour-dusted robot proudly hoisting a wildly lopsided sourdough.
 // Pure Node: hand-rolled rasterizer + PNG encoder, no dependencies.
 import { deflateSync } from "node:zlib";
